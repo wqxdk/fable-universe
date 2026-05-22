@@ -1,0 +1,6 @@
+第一步：在 Cursor 里打开 AI 对话，输入：
+"请读取 fable_world.md 和 fable_prompt.md，
+ 围绕【你选的概念名称】写一则寓言"
+
+第二步：AI 写完后，把输出粘贴到 output.txt，
+         运行 python update_world.py，完成。
